@@ -1,0 +1,965 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.13.3 on win32)" generated="2025-08-23T18:35:10.059420" rpa="false" schemaversion="5">
+<suite id="s1" name="Test" source="C:\Users\user\PycharmProjects\Task20RobotFrameworkMiniProject\test">
+<suite id="s1-s1" name="Test Cart" source="C:\Users\user\PycharmProjects\Task20RobotFrameworkMiniProject\test\test_cart.robot">
+<test id="s1-s1-t1" name="TC3 Add Product To Cart" line="10">
+<kw name="Open Webpage" owner="common_keywords">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:10.476868" level="INFO">Opening browser 'Edge' to base url 'https://www.saucedemo.com/'.</msg>
+<msg time="2025-08-23T18:35:10.758225" level="WARN">There was an error managing msedgedriver (error sending request for url (https://msedgedriver.azureedge.net/LATEST_RELEASE_139_WINDOWS)); using driver found in the cache</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-08-23T18:35:10.476555" elapsed="6.736864"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-08-23T18:35:17.213900" elapsed="0.072643"/>
+</kw>
+<doc>Launches the SauceDemo Webpage in Chrome Browser</doc>
+<status status="PASS" start="2025-08-23T18:35:10.475703" elapsed="6.811026"/>
+</kw>
+<kw name="Enter Credentials And Login" owner="common_keywords">
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:17.334784" level="INFO">Element 'class=login_logo' is displayed.</msg>
+<arg>${HOME_SCREEN_TITLE}</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2025-08-23T18:35:17.288218" elapsed="0.046709"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:17.335673" level="INFO">Typing text 'standard_user' into text field 'id=user-name'.</msg>
+<arg>${USERNAME_INPUT}</arg>
+<arg>${USERNAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-23T18:35:17.335193" elapsed="0.234437"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:17.570211" level="INFO">Typing password into text field 'id=password'.</msg>
+<msg time="2025-08-23T18:35:17.617215" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>${PASSWORD_INPUT}</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-23T18:35:17.569866" elapsed="0.166664"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:17.737552" level="INFO">Clicking button 'name=login-button'.</msg>
+<arg>${LOGIN_BUTTON}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-23T18:35:17.736993" elapsed="0.247673"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:18.360914" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-1.png"&gt;&lt;img src="selenium-screenshot-1.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-08-23T18:35:17.985104" elapsed="0.375963"/>
+</kw>
+<arg>${PASSWORD}</arg>
+<doc>Enters the username, password and clicking on Login button</doc>
+<status status="PASS" start="2025-08-23T18:35:17.287467" elapsed="1.073732"/>
+</kw>
+<kw name="Verify Products Page Is Loaded After Login" owner="common_keywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${BURGER_MENU}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-08-23T18:35:18.362039" elapsed="0.028848"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:18.413356" level="INFO">Element 'id=react-burger-menu-btn' is displayed.</msg>
+<arg>${BURGER_MENU}</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2025-08-23T18:35:18.391078" elapsed="0.022379"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:18.413906" level="INFO">Verifying element 'xpath=//span[@class='title' and text() = 'Products']' contains exact text 'Products'.</msg>
+<arg>${PRODUCTS_TITLE}</arg>
+<arg>Products</arg>
+<arg>Products page is loaded</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2025-08-23T18:35:18.413632" elapsed="0.038165"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:18.697908" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-2.png"&gt;&lt;img src="selenium-screenshot-2.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-08-23T18:35:18.451996" elapsed="0.246063"/>
+</kw>
+<doc>Verify the login is success and products are loaded</doc>
+<status status="PASS" start="2025-08-23T18:35:18.361710" elapsed="0.336546"/>
+</kw>
+<kw name="Add Product To The Cart" owner="common_keywords">
+<if>
+<branch type="IF" condition="'${SINGLE_PRODUCT}' != '${EMPTY}'">
+<kw name="Click On Given Element" owner="locators">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:18.701167" level="INFO">Clicking element 'xpath=//div[text()='Sauce Labs Backpack']'.</msg>
+<arg>xpath=//div[text()='${PRODUCT_NAME}']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-23T18:35:18.700841" elapsed="0.131084"/>
+</kw>
+<arg>${SINGLE_PRODUCT}</arg>
+<doc>Clicking on given product</doc>
+<status status="PASS" start="2025-08-23T18:35:18.700472" elapsed="0.131605"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:18.832687" level="INFO">Clicking element 'id=add-to-cart'.</msg>
+<arg>${Add_TO_CART}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-23T18:35:18.832291" elapsed="0.109612"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:18.942691" level="INFO">Clicking element 'id=back-to-products'.</msg>
+<arg>${BACK_TO_PRODUCTS}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-23T18:35:18.942220" elapsed="0.108112"/>
+</kw>
+<status status="PASS" start="2025-08-23T18:35:18.699375" elapsed="0.351122"/>
+</branch>
+<branch type="ELSE">
+<for flavor="IN">
+<iter>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${PRODUCTS_TITLE}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="NOT RUN" start="2025-08-23T18:35:19.052330" elapsed="0.000195"/>
+</kw>
+<kw name="Click On Given Element" owner="locators">
+<arg>${PRODUCT}</arg>
+<doc>Clicking on given product</doc>
+<status status="NOT RUN" start="2025-08-23T18:35:19.052953" elapsed="0.000109"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>${Add_TO_CART}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2025-08-23T18:35:19.053390" elapsed="0.000063"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>${BACK_TO_PRODUCTS}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2025-08-23T18:35:19.053624" elapsed="0.000045"/>
+</kw>
+<var name="${PRODUCT}"/>
+<status status="NOT RUN" start="2025-08-23T18:35:19.051634" elapsed="0.002105"/>
+</iter>
+<var>${PRODUCT}</var>
+<value>@{PRODUCT_DETAIL}</value>
+<status status="NOT RUN" start="2025-08-23T18:35:19.050933" elapsed="0.002880"/>
+</for>
+<status status="NOT RUN" start="2025-08-23T18:35:19.050681" elapsed="0.003220"/>
+</branch>
+<status status="PASS" start="2025-08-23T18:35:18.699338" elapsed="0.354926"/>
+</if>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:19.361460" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-3.png"&gt;&lt;img src="selenium-screenshot-3.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-08-23T18:35:19.054505" elapsed="0.307085"/>
+</kw>
+<arg>${SINGLE_PRODUCT}</arg>
+<doc>Select the given product/products</doc>
+<status status="PASS" start="2025-08-23T18:35:18.698906" elapsed="0.662812"/>
+</kw>
+<kw name="Validate The Product Count In The Cart Icon" owner="common_keywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${CART_BADGE_COUNT}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-08-23T18:35:19.363025" elapsed="0.024405"/>
+</kw>
+<if>
+<branch type="IF" condition="'${SINGLE_PRODUCT}'!='${EMPTY}'">
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:19.389216" level="INFO">Verifying element 'class=shopping_cart_badge' contains exact text '1'.</msg>
+<arg>${CART_BADGE_COUNT}</arg>
+<arg>1</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2025-08-23T18:35:19.388884" elapsed="0.025083"/>
+</kw>
+<status status="PASS" start="2025-08-23T18:35:19.387611" elapsed="0.026516"/>
+</branch>
+<branch type="ELSE">
+<kw name="Get Length" owner="BuiltIn">
+<var>${COUNT}</var>
+<arg>${PRODUCT_DETAIL}</arg>
+<doc>Returns and logs the length of the given item as an integer.</doc>
+<status status="NOT RUN" start="2025-08-23T18:35:19.414474" elapsed="0.000066"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<arg>${CART_BADGE_COUNT}</arg>
+<arg>${COUNT}</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="NOT RUN" start="2025-08-23T18:35:19.414758" elapsed="0.000062"/>
+</kw>
+<status status="NOT RUN" start="2025-08-23T18:35:19.414233" elapsed="0.000683"/>
+</branch>
+<status status="PASS" start="2025-08-23T18:35:19.387572" elapsed="0.027421"/>
+</if>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:19.630283" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-4.png"&gt;&lt;img src="selenium-screenshot-4.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-08-23T18:35:19.415212" elapsed="0.215240"/>
+</kw>
+<arg>${SINGLE_PRODUCT}</arg>
+<doc>Validates the product count in the cart symbol</doc>
+<status status="PASS" start="2025-08-23T18:35:19.362376" elapsed="0.268197"/>
+</kw>
+<kw name="Verify The Product Added To The Cart" owner="common_keywords">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:19.631868" level="INFO">Clicking element 'class=shopping_cart_link'.</msg>
+<arg>${GOTO_CART}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-23T18:35:19.631630" elapsed="0.114035"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${YOUR_CART_TITLE}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-08-23T18:35:19.745979" elapsed="0.032347"/>
+</kw>
+<if>
+<branch type="IF" condition="'${SINGLE_PRODUCT}'!='${EMPTY}'">
+<kw name="Verify Product In Cart" owner="locators">
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:19.802307" level="INFO">Element 'xpath=//div[text()='Sauce Labs Backpack']' is displayed.</msg>
+<arg>xpath=//div[text()='${PRODUCT_NAME}']</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2025-08-23T18:35:19.779564" elapsed="0.022844"/>
+</kw>
+<arg>${SINGLE_PRODUCT}</arg>
+<doc>Verifying the given product is displayed or not</doc>
+<status status="PASS" start="2025-08-23T18:35:19.779230" elapsed="0.023289"/>
+</kw>
+<status status="PASS" start="2025-08-23T18:35:19.778478" elapsed="0.024096"/>
+</branch>
+<branch type="ELSE">
+<for flavor="IN">
+<iter>
+<kw name="Verify Product In Cart" owner="locators">
+<arg>${PRODUCT}</arg>
+<doc>Verifying the given product is displayed or not</doc>
+<status status="NOT RUN" start="2025-08-23T18:35:19.802990" elapsed="0.000044"/>
+</kw>
+<var name="${PRODUCT}"/>
+<status status="NOT RUN" start="2025-08-23T18:35:19.802827" elapsed="0.000259"/>
+</iter>
+<var>${PRODUCT}</var>
+<value>@{PRODUCT_DETAIL}</value>
+<status status="NOT RUN" start="2025-08-23T18:35:19.802732" elapsed="0.000408"/>
+</for>
+<status status="NOT RUN" start="2025-08-23T18:35:19.802652" elapsed="0.000556"/>
+</branch>
+<status status="PASS" start="2025-08-23T18:35:19.778447" elapsed="0.024799"/>
+</if>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:19.966629" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-5.png"&gt;&lt;img src="selenium-screenshot-5.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-08-23T18:35:19.803361" elapsed="0.163443"/>
+</kw>
+<arg>${SINGLE_PRODUCT}</arg>
+<doc>Validate the navigation to the cart and then the product deatils in the cart</doc>
+<status status="PASS" start="2025-08-23T18:35:19.631163" elapsed="0.335817"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-08-23T18:35:19.967669" elapsed="2.851644"/>
+</kw>
+<doc>Testcase to validate the product details in Cart</doc>
+<status status="PASS" start="2025-08-23T18:35:10.474534" elapsed="12.345635"/>
+</test>
+<test id="s1-s1-t2" name="TC4 Verify The Product Details In The Checkout Overview" line="21">
+<kw name="Open Webpage" owner="common_keywords">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:22.828025" level="INFO">Opening browser 'Edge' to base url 'https://www.saucedemo.com/'.</msg>
+<msg time="2025-08-23T18:35:23.000139" level="WARN">There was an error managing msedgedriver (error sending request for url (https://msedgedriver.azureedge.net/LATEST_RELEASE_139_WINDOWS)); using driver found in the cache</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-08-23T18:35:22.827204" elapsed="5.393693"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-08-23T18:35:28.221272" elapsed="0.058781"/>
+</kw>
+<doc>Launches the SauceDemo Webpage in Chrome Browser</doc>
+<status status="PASS" start="2025-08-23T18:35:22.826127" elapsed="5.454169"/>
+</kw>
+<kw name="Enter Credentials And Login" owner="common_keywords">
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:28.331595" level="INFO">Element 'class=login_logo' is displayed.</msg>
+<arg>${HOME_SCREEN_TITLE}</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2025-08-23T18:35:28.281790" elapsed="0.049909"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:28.332173" level="INFO">Typing text 'standard_user' into text field 'id=user-name'.</msg>
+<arg>${USERNAME_INPUT}</arg>
+<arg>${USERNAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-23T18:35:28.331883" elapsed="0.194750"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:28.527186" level="INFO">Typing password into text field 'id=password'.</msg>
+<msg time="2025-08-23T18:35:28.569671" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>${PASSWORD_INPUT}</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-23T18:35:28.526857" elapsed="0.130012"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:28.657788" level="INFO">Clicking button 'name=login-button'.</msg>
+<arg>${LOGIN_BUTTON}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-23T18:35:28.657292" elapsed="0.195026"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:29.239993" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-6.png"&gt;&lt;img src="selenium-screenshot-6.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-08-23T18:35:28.852711" elapsed="0.387453"/>
+</kw>
+<arg>${PASSWORD}</arg>
+<doc>Enters the username, password and clicking on Login button</doc>
+<status status="PASS" start="2025-08-23T18:35:28.280928" elapsed="0.959356"/>
+</kw>
+<kw name="Verify Products Page Is Loaded After Login" owner="common_keywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${BURGER_MENU}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-08-23T18:35:29.240993" elapsed="0.025646"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:29.286610" level="INFO">Element 'id=react-burger-menu-btn' is displayed.</msg>
+<arg>${BURGER_MENU}</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2025-08-23T18:35:29.266857" elapsed="0.019855"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:29.287170" level="INFO">Verifying element 'xpath=//span[@class='title' and text() = 'Products']' contains exact text 'Products'.</msg>
+<arg>${PRODUCTS_TITLE}</arg>
+<arg>Products</arg>
+<arg>Products page is loaded</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2025-08-23T18:35:29.286891" elapsed="0.037259"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:29.564594" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-7.png"&gt;&lt;img src="selenium-screenshot-7.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-08-23T18:35:29.324372" elapsed="0.240381"/>
+</kw>
+<doc>Verify the login is success and products are loaded</doc>
+<status status="PASS" start="2025-08-23T18:35:29.240696" elapsed="0.324176"/>
+</kw>
+<kw name="Add Product To The Cart" owner="common_keywords">
+<if>
+<branch type="IF" condition="'${SINGLE_PRODUCT}' != '${EMPTY}'">
+<kw name="Click On Given Element" owner="locators">
+<arg>${SINGLE_PRODUCT}</arg>
+<doc>Clicking on given product</doc>
+<status status="NOT RUN" start="2025-08-23T18:35:29.567525" elapsed="0.000047"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>${Add_TO_CART}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2025-08-23T18:35:29.567711" elapsed="0.000035"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<arg>${BACK_TO_PRODUCTS}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="NOT RUN" start="2025-08-23T18:35:29.567859" elapsed="0.000032"/>
+</kw>
+<status status="NOT RUN" start="2025-08-23T18:35:29.566621" elapsed="0.001316"/>
+</branch>
+<branch type="ELSE">
+<for flavor="IN">
+<iter>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${PRODUCTS_TITLE}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-08-23T18:35:29.568395" elapsed="0.019853"/>
+</kw>
+<kw name="Click On Given Element" owner="locators">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:29.589069" level="INFO">Clicking element 'xpath=//div[text()='Sauce Labs Bolt T-Shirt']'.</msg>
+<arg>xpath=//div[text()='${PRODUCT_NAME}']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-23T18:35:29.588826" elapsed="0.117988"/>
+</kw>
+<arg>${PRODUCT}</arg>
+<doc>Clicking on given product</doc>
+<status status="PASS" start="2025-08-23T18:35:29.588486" elapsed="0.118594"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:29.707966" level="INFO">Clicking element 'id=add-to-cart'.</msg>
+<arg>${Add_TO_CART}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-23T18:35:29.707331" elapsed="0.105848"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:29.813628" level="INFO">Clicking element 'id=back-to-products'.</msg>
+<arg>${BACK_TO_PRODUCTS}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-23T18:35:29.813376" elapsed="0.107235"/>
+</kw>
+<var name="${PRODUCT}">Sauce Labs Bolt T-Shirt</var>
+<status status="PASS" start="2025-08-23T18:35:29.568288" elapsed="0.352477"/>
+</iter>
+<iter>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${PRODUCTS_TITLE}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-08-23T18:35:29.921308" elapsed="0.026054"/>
+</kw>
+<kw name="Click On Given Element" owner="locators">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:29.948481" level="INFO">Clicking element 'xpath=//div[text()='Sauce Labs Onesie']'.</msg>
+<arg>xpath=//div[text()='${PRODUCT_NAME}']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-23T18:35:29.948217" elapsed="0.108735"/>
+</kw>
+<arg>${PRODUCT}</arg>
+<doc>Clicking on given product</doc>
+<status status="PASS" start="2025-08-23T18:35:29.947744" elapsed="0.109495"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:30.057813" level="INFO">Clicking element 'id=add-to-cart'.</msg>
+<arg>${Add_TO_CART}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-23T18:35:30.057473" elapsed="0.084228"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:30.142345" level="INFO">Clicking element 'id=back-to-products'.</msg>
+<arg>${BACK_TO_PRODUCTS}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-23T18:35:30.141970" elapsed="0.086020"/>
+</kw>
+<var name="${PRODUCT}">Sauce Labs Onesie</var>
+<status status="PASS" start="2025-08-23T18:35:29.921092" elapsed="0.307239"/>
+</iter>
+<iter>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${PRODUCTS_TITLE}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-08-23T18:35:30.229026" elapsed="0.022855"/>
+</kw>
+<kw name="Click On Given Element" owner="locators">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:30.252736" level="INFO">Clicking element 'xpath=//div[text()='Sauce Labs Bike Light']'.</msg>
+<arg>xpath=//div[text()='${PRODUCT_NAME}']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-23T18:35:30.252490" elapsed="0.117558"/>
+</kw>
+<arg>${PRODUCT}</arg>
+<doc>Clicking on given product</doc>
+<status status="PASS" start="2025-08-23T18:35:30.252138" elapsed="0.118127"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:30.370996" level="INFO">Clicking element 'id=add-to-cart'.</msg>
+<arg>${Add_TO_CART}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-23T18:35:30.370522" elapsed="0.085356"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:30.456441" level="INFO">Clicking element 'id=back-to-products'.</msg>
+<arg>${BACK_TO_PRODUCTS}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-23T18:35:30.456152" elapsed="0.085942"/>
+</kw>
+<var name="${PRODUCT}">Sauce Labs Bike Light</var>
+<status status="PASS" start="2025-08-23T18:35:30.228639" elapsed="0.313933"/>
+</iter>
+<var>${PRODUCT}</var>
+<value>@{PRODUCT_DETAIL}</value>
+<status status="PASS" start="2025-08-23T18:35:29.568075" elapsed="0.974811"/>
+</for>
+<status status="PASS" start="2025-08-23T18:35:29.568007" elapsed="0.975106"/>
+</branch>
+<status status="PASS" start="2025-08-23T18:35:29.566583" elapsed="0.976630"/>
+</if>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:30.836134" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-8.png"&gt;&lt;img src="selenium-screenshot-8.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-08-23T18:35:30.543491" elapsed="0.292781"/>
+</kw>
+<arg>${EMPTY}</arg>
+<arg>@{MULTIPLE_PRODUCTS}</arg>
+<doc>Select the given product/products</doc>
+<status status="PASS" start="2025-08-23T18:35:29.565359" elapsed="1.271036"/>
+</kw>
+<kw name="Validate The Product Count In The Cart Icon" owner="common_keywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${CART_BADGE_COUNT}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-08-23T18:35:30.837752" elapsed="0.022640"/>
+</kw>
+<if>
+<branch type="IF" condition="'${SINGLE_PRODUCT}'!='${EMPTY}'">
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<arg>${CART_BADGE_COUNT}</arg>
+<arg>1</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="NOT RUN" start="2025-08-23T18:35:30.861534" elapsed="0.000045"/>
+</kw>
+<status status="NOT RUN" start="2025-08-23T18:35:30.860557" elapsed="0.001095"/>
+</branch>
+<branch type="ELSE">
+<kw name="Get Length" owner="BuiltIn">
+<msg time="2025-08-23T18:35:30.862034" level="INFO">Length is 3.</msg>
+<msg time="2025-08-23T18:35:30.862151" level="INFO">${COUNT} = 3</msg>
+<var>${COUNT}</var>
+<arg>${PRODUCT_DETAIL}</arg>
+<doc>Returns and logs the length of the given item as an integer.</doc>
+<status status="PASS" start="2025-08-23T18:35:30.861853" elapsed="0.000336"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:30.862711" level="INFO">Verifying element 'class=shopping_cart_badge' contains exact text '3'.</msg>
+<arg>${CART_BADGE_COUNT}</arg>
+<arg>${COUNT}</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2025-08-23T18:35:30.862339" elapsed="0.021603"/>
+</kw>
+<status status="PASS" start="2025-08-23T18:35:30.861713" elapsed="0.022342"/>
+</branch>
+<status status="PASS" start="2025-08-23T18:35:30.860521" elapsed="0.023599"/>
+</if>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:31.103219" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-9.png"&gt;&lt;img src="selenium-screenshot-9.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-08-23T18:35:30.884285" elapsed="0.219093"/>
+</kw>
+<arg>${EMPTY}</arg>
+<arg>@{MULTIPLE_PRODUCTS}</arg>
+<doc>Validates the product count in the cart symbol</doc>
+<status status="PASS" start="2025-08-23T18:35:30.836891" elapsed="0.266609"/>
+</kw>
+<kw name="Verify The Product Added To The Cart" owner="common_keywords">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:31.105478" level="INFO">Clicking element 'class=shopping_cart_link'.</msg>
+<arg>${GOTO_CART}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-23T18:35:31.105246" elapsed="0.116906"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${YOUR_CART_TITLE}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-08-23T18:35:31.222528" elapsed="0.030777"/>
+</kw>
+<if>
+<branch type="IF" condition="'${SINGLE_PRODUCT}'!='${EMPTY}'">
+<kw name="Verify Product In Cart" owner="locators">
+<arg>${SINGLE_PRODUCT}</arg>
+<doc>Verifying the given product is displayed or not</doc>
+<status status="NOT RUN" start="2025-08-23T18:35:31.254211" elapsed="0.000046"/>
+</kw>
+<status status="NOT RUN" start="2025-08-23T18:35:31.253457" elapsed="0.000857"/>
+</branch>
+<branch type="ELSE">
+<for flavor="IN">
+<iter>
+<kw name="Verify Product In Cart" owner="locators">
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:31.277675" level="INFO">Element 'xpath=//div[text()='Sauce Labs Bolt T-Shirt']' is displayed.</msg>
+<arg>xpath=//div[text()='${PRODUCT_NAME}']</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2025-08-23T18:35:31.255081" elapsed="0.022696"/>
+</kw>
+<arg>${PRODUCT}</arg>
+<doc>Verifying the given product is displayed or not</doc>
+<status status="PASS" start="2025-08-23T18:35:31.254761" elapsed="0.023126"/>
+</kw>
+<var name="${PRODUCT}">Sauce Labs Bolt T-Shirt</var>
+<status status="PASS" start="2025-08-23T18:35:31.254608" elapsed="0.023338"/>
+</iter>
+<iter>
+<kw name="Verify Product In Cart" owner="locators">
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:31.299447" level="INFO">Element 'xpath=//div[text()='Sauce Labs Onesie']' is displayed.</msg>
+<arg>xpath=//div[text()='${PRODUCT_NAME}']</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2025-08-23T18:35:31.278593" elapsed="0.020954"/>
+</kw>
+<arg>${PRODUCT}</arg>
+<doc>Verifying the given product is displayed or not</doc>
+<status status="PASS" start="2025-08-23T18:35:31.278279" elapsed="0.021377"/>
+</kw>
+<var name="${PRODUCT}">Sauce Labs Onesie</var>
+<status status="PASS" start="2025-08-23T18:35:31.278093" elapsed="0.021621"/>
+</iter>
+<iter>
+<kw name="Verify Product In Cart" owner="locators">
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:31.321128" level="INFO">Element 'xpath=//div[text()='Sauce Labs Bike Light']' is displayed.</msg>
+<arg>xpath=//div[text()='${PRODUCT_NAME}']</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2025-08-23T18:35:31.300339" elapsed="0.020898"/>
+</kw>
+<arg>${PRODUCT}</arg>
+<doc>Verifying the given product is displayed or not</doc>
+<status status="PASS" start="2025-08-23T18:35:31.300024" elapsed="0.021335"/>
+</kw>
+<var name="${PRODUCT}">Sauce Labs Bike Light</var>
+<status status="PASS" start="2025-08-23T18:35:31.299861" elapsed="0.021568"/>
+</iter>
+<var>${PRODUCT}</var>
+<value>@{PRODUCT_DETAIL}</value>
+<status status="PASS" start="2025-08-23T18:35:31.254430" elapsed="0.067075"/>
+</for>
+<status status="PASS" start="2025-08-23T18:35:31.254364" elapsed="0.067221"/>
+</branch>
+<status status="PASS" start="2025-08-23T18:35:31.253425" elapsed="0.068214"/>
+</if>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:31.470436" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-10.png"&gt;&lt;img src="selenium-screenshot-10.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-08-23T18:35:31.321789" elapsed="0.148797"/>
+</kw>
+<arg>${EMPTY}</arg>
+<arg>@{MULTIPLE_PRODUCTS}</arg>
+<doc>Validate the navigation to the cart and then the product deatils in the cart</doc>
+<status status="PASS" start="2025-08-23T18:35:31.104099" elapsed="0.366607"/>
+</kw>
+<kw name="Enter Your Information And Proceed With Checkout" owner="common_keywords">
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:31.471880" level="INFO">Clicking button 'id=checkout'.</msg>
+<arg>${CHECKOUT_BUTTON}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-23T18:35:31.471638" elapsed="0.146445"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${YOUR_INFORMATION_TITLE}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-08-23T18:35:31.618329" elapsed="0.029675"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:31.648540" level="INFO">Typing text 'Indumathi' into text field 'id=first-name'.</msg>
+<arg>${FIRST_NAME_TEXTBOX}</arg>
+<arg>${FIRST_NAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-23T18:35:31.648217" elapsed="0.153519"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:31.802541" level="INFO">Typing text 'Nagarajan' into text field 'id=last-name'.</msg>
+<arg>${LAST_NAME_TEXTBOX}</arg>
+<arg>${LAST_NAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-23T18:35:31.802044" elapsed="0.156387"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:31.959300" level="INFO">Typing text 'az1234' into text field 'id=postal-code'.</msg>
+<arg>${POSTAL_CODE_TEXTBOX}</arg>
+<arg>${POSTAL_CODE}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-23T18:35:31.958779" elapsed="0.130307"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:32.089653" level="INFO">Clicking button 'id=continue'.</msg>
+<arg>${CONTINUE_BUTTON}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-23T18:35:32.089338" elapsed="0.216033"/>
+</kw>
+<doc>Navigate to Checkout screen by filling in the personal details</doc>
+<status status="PASS" start="2025-08-23T18:35:31.471314" elapsed="0.834357"/>
+</kw>
+<kw name="Verify Product Quantity and Description In Checkout Overview" owner="common_keywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${CHECKOUT_OVERVIEW_TITLE}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-08-23T18:35:32.309583" elapsed="0.032450"/>
+</kw>
+<for flavor="IN">
+<iter>
+<kw name="Verify Product In Cart" owner="locators">
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:32.367459" level="INFO">Element 'xpath=//div[text()='Sauce Labs Bolt T-Shirt']' is displayed.</msg>
+<arg>xpath=//div[text()='${PRODUCT_NAME}']</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2025-08-23T18:35:32.343766" elapsed="0.023879"/>
+</kw>
+<arg>${PRODUCT}</arg>
+<doc>Verifying the given product is displayed or not</doc>
+<status status="PASS" start="2025-08-23T18:35:32.343053" elapsed="0.024817"/>
+</kw>
+<kw name="Verify The Quantity Of Given Product" owner="locators">
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:32.369696" level="INFO">Verifying element 'xpath=//div[@class='inventory_item_name' and text()='Sauce Labs Bolt T-Shirt']/ancestor::div[@class='cart_item']//div[@class='cart_quantity']' contains exact text '1'.</msg>
+<arg>xpath=//div[@class='inventory_item_name' and text()='${PRODUCT_NAME}']/ancestor::div[@class='cart_item']//div[@class='cart_quantity']</arg>
+<arg>1</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2025-08-23T18:35:32.369139" elapsed="0.033993"/>
+</kw>
+<arg>${PRODUCT}</arg>
+<arg>${QUANTITY}</arg>
+<doc>To validate the quantity of each product</doc>
+<status status="PASS" start="2025-08-23T18:35:32.368266" elapsed="0.035094"/>
+</kw>
+<var name="${PRODUCT}">Sauce Labs Bolt T-Shirt</var>
+<status status="PASS" start="2025-08-23T18:35:32.342716" elapsed="0.060765"/>
+</iter>
+<iter>
+<kw name="Verify Product In Cart" owner="locators">
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:32.427672" level="INFO">Element 'xpath=//div[text()='Sauce Labs Onesie']' is displayed.</msg>
+<arg>xpath=//div[text()='${PRODUCT_NAME}']</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2025-08-23T18:35:32.404616" elapsed="0.023256"/>
+</kw>
+<arg>${PRODUCT}</arg>
+<doc>Verifying the given product is displayed or not</doc>
+<status status="PASS" start="2025-08-23T18:35:32.404033" elapsed="0.024047"/>
+</kw>
+<kw name="Verify The Quantity Of Given Product" owner="locators">
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:32.429740" level="INFO">Verifying element 'xpath=//div[@class='inventory_item_name' and text()='Sauce Labs Onesie']/ancestor::div[@class='cart_item']//div[@class='cart_quantity']' contains exact text '1'.</msg>
+<arg>xpath=//div[@class='inventory_item_name' and text()='${PRODUCT_NAME}']/ancestor::div[@class='cart_item']//div[@class='cart_quantity']</arg>
+<arg>1</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2025-08-23T18:35:32.429171" elapsed="0.032090"/>
+</kw>
+<arg>${PRODUCT}</arg>
+<arg>${QUANTITY}</arg>
+<doc>To validate the quantity of each product</doc>
+<status status="PASS" start="2025-08-23T18:35:32.428431" elapsed="0.033058"/>
+</kw>
+<var name="${PRODUCT}">Sauce Labs Onesie</var>
+<status status="PASS" start="2025-08-23T18:35:32.403748" elapsed="0.057874"/>
+</iter>
+<iter>
+<kw name="Verify Product In Cart" owner="locators">
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:32.487580" level="INFO">Element 'xpath=//div[text()='Sauce Labs Bike Light']' is displayed.</msg>
+<arg>xpath=//div[text()='${PRODUCT_NAME}']</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2025-08-23T18:35:32.462846" elapsed="0.024839"/>
+</kw>
+<arg>${PRODUCT}</arg>
+<doc>Verifying the given product is displayed or not</doc>
+<status status="PASS" start="2025-08-23T18:35:32.462187" elapsed="0.025610"/>
+</kw>
+<kw name="Verify The Quantity Of Given Product" owner="locators">
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:32.488621" level="INFO">Verifying element 'xpath=//div[@class='inventory_item_name' and text()='Sauce Labs Bike Light']/ancestor::div[@class='cart_item']//div[@class='cart_quantity']' contains exact text '1'.</msg>
+<arg>xpath=//div[@class='inventory_item_name' and text()='${PRODUCT_NAME}']/ancestor::div[@class='cart_item']//div[@class='cart_quantity']</arg>
+<arg>1</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2025-08-23T18:35:32.488363" elapsed="0.024524"/>
+</kw>
+<arg>${PRODUCT}</arg>
+<arg>${QUANTITY}</arg>
+<doc>To validate the quantity of each product</doc>
+<status status="PASS" start="2025-08-23T18:35:32.487995" elapsed="0.025026"/>
+</kw>
+<var name="${PRODUCT}">Sauce Labs Bike Light</var>
+<status status="PASS" start="2025-08-23T18:35:32.461920" elapsed="0.051163"/>
+</iter>
+<var>${PRODUCT}</var>
+<value>@{MULTIPLE_PRODUCTS}</value>
+<status status="PASS" start="2025-08-23T18:35:32.342253" elapsed="0.170894"/>
+</for>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:32.729326" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-11.png"&gt;&lt;img src="selenium-screenshot-11.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-08-23T18:35:32.513511" elapsed="0.216107"/>
+</kw>
+<arg>1</arg>
+<doc>Verifying the product name and quantity in the Checkout Overview screen</doc>
+<status status="PASS" start="2025-08-23T18:35:32.307699" elapsed="0.422142"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-08-23T18:35:32.730509" elapsed="2.335683"/>
+</kw>
+<doc>Testcase to validate the product details in the Checkout screen</doc>
+<status status="PASS" start="2025-08-23T18:35:22.823133" elapsed="12.243719"/>
+</test>
+<status status="PASS" start="2025-08-23T18:35:10.101239" elapsed="24.966948"/>
+</suite>
+<suite id="s1-s2" name="Test Login" source="C:\Users\user\PycharmProjects\Task20RobotFrameworkMiniProject\test\test_login.robot">
+<test id="s1-s2-t1" name="TC1 Login Successful" line="11">
+<kw name="Open Webpage" owner="common_keywords">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:35.083595" level="INFO">Opening browser 'Edge' to base url 'https://www.saucedemo.com/'.</msg>
+<msg time="2025-08-23T18:35:35.271926" level="WARN">There was an error managing msedgedriver (error sending request for url (https://msedgedriver.azureedge.net/LATEST_RELEASE_139_WINDOWS)); using driver found in the cache</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-08-23T18:35:35.083169" elapsed="4.019779"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-08-23T18:35:39.103640" elapsed="0.070238"/>
+</kw>
+<doc>Launches the SauceDemo Webpage in Chrome Browser</doc>
+<status status="PASS" start="2025-08-23T18:35:35.082603" elapsed="4.094349"/>
+</kw>
+<kw name="Enter Credentials And Login" owner="common_keywords">
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:39.247874" level="INFO">Element 'class=login_logo' is displayed.</msg>
+<arg>${HOME_SCREEN_TITLE}</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2025-08-23T18:35:39.189730" elapsed="0.058355"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:39.249061" level="INFO">Typing text 'standard_user' into text field 'id=user-name'.</msg>
+<arg>${USERNAME_INPUT}</arg>
+<arg>${USERNAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-23T18:35:39.248472" elapsed="0.244412"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:39.493975" level="INFO">Typing password into text field 'id=password'.</msg>
+<msg time="2025-08-23T18:35:39.540450" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>${PASSWORD_INPUT}</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-23T18:35:39.493235" elapsed="0.154462"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:39.648563" level="INFO">Clicking button 'name=login-button'.</msg>
+<arg>${LOGIN_BUTTON}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-23T18:35:39.648085" elapsed="0.185365"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:40.190196" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-12.png"&gt;&lt;img src="selenium-screenshot-12.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-08-23T18:35:39.833809" elapsed="0.356591"/>
+</kw>
+<arg>${PASSWORD}</arg>
+<doc>Enters the username, password and clicking on Login button</doc>
+<status status="PASS" start="2025-08-23T18:35:39.188768" elapsed="1.001888"/>
+</kw>
+<kw name="Verify Products Page Is Loaded After Login" owner="common_keywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${BURGER_MENU}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-08-23T18:35:40.191791" elapsed="0.024605"/>
+</kw>
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:40.235762" level="INFO">Element 'id=react-burger-menu-btn' is displayed.</msg>
+<arg>${BURGER_MENU}</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2025-08-23T18:35:40.216613" elapsed="0.019258"/>
+</kw>
+<kw name="Element Text Should Be" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:40.236380" level="INFO">Verifying element 'xpath=//span[@class='title' and text() = 'Products']' contains exact text 'Products'.</msg>
+<arg>${PRODUCTS_TITLE}</arg>
+<arg>Products</arg>
+<arg>Products page is loaded</arg>
+<doc>Verifies that element ``locator`` contains exact the text ``expected``.</doc>
+<status status="PASS" start="2025-08-23T18:35:40.236064" elapsed="0.032774"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:40.497183" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-13.png"&gt;&lt;img src="selenium-screenshot-13.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-08-23T18:35:40.269213" elapsed="0.228130"/>
+</kw>
+<doc>Verify the login is success and products are loaded</doc>
+<status status="PASS" start="2025-08-23T18:35:40.191250" elapsed="0.306220"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-08-23T18:35:40.497979" elapsed="2.322449"/>
+</kw>
+<doc>Test successful login using valid credentials</doc>
+<status status="PASS" start="2025-08-23T18:35:35.081585" elapsed="7.739667"/>
+</test>
+<test id="s1-s2-t2" name="TC2 Unsuccessful Login" line="19">
+<kw name="Open Webpage" owner="common_keywords">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:42.828034" level="INFO">Opening browser 'Edge' to base url 'https://www.saucedemo.com/'.</msg>
+<msg time="2025-08-23T18:35:42.996421" level="WARN">There was an error managing msedgedriver (error sending request for url (https://msedgedriver.azureedge.net/LATEST_RELEASE_139_WINDOWS)); using driver found in the cache</msg>
+<arg>${URL}</arg>
+<arg>${BROWSER}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-08-23T18:35:42.827206" elapsed="6.370912"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-08-23T18:35:49.198368" elapsed="0.066928"/>
+</kw>
+<doc>Launches the SauceDemo Webpage in Chrome Browser</doc>
+<status status="PASS" start="2025-08-23T18:35:42.826164" elapsed="6.439341"/>
+</kw>
+<kw name="Enter Credentials And Login" owner="common_keywords">
+<kw name="Element Should Be Visible" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:49.313842" level="INFO">Element 'class=login_logo' is displayed.</msg>
+<arg>${HOME_SCREEN_TITLE}</arg>
+<doc>Verifies that the element identified by ``locator`` is visible.</doc>
+<status status="PASS" start="2025-08-23T18:35:49.268990" elapsed="0.044996"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:49.314682" level="INFO">Typing text 'standard_user' into text field 'id=user-name'.</msg>
+<arg>${USERNAME_INPUT}</arg>
+<arg>${USERNAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-23T18:35:49.314268" elapsed="0.208483"/>
+</kw>
+<kw name="Input Password" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:49.523901" level="INFO">Typing password into text field 'id=password'.</msg>
+<msg time="2025-08-23T18:35:49.580675" level="INFO">Temporally setting log level to: NONE</msg>
+<arg>${PASSWORD_INPUT}</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given password into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-23T18:35:49.523278" elapsed="0.150919"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:49.674899" level="INFO">Clicking button 'name=login-button'.</msg>
+<arg>${LOGIN_BUTTON}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-08-23T18:35:49.674520" elapsed="0.138936"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:50.021856" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-14.png"&gt;&lt;img src="selenium-screenshot-14.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-08-23T18:35:49.813812" elapsed="0.208180"/>
+</kw>
+<arg>${INVALID_PASSWORD}</arg>
+<doc>Enters the username, password and clicking on Login button</doc>
+<status status="PASS" start="2025-08-23T18:35:49.266025" elapsed="0.756090"/>
+</kw>
+<kw name="Verify Login Error Is Shown" owner="common_keywords">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${ERROR_MESSAGE}</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-08-23T18:35:50.022865" elapsed="0.023602"/>
+</kw>
+<kw name="Element Should Contain" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:50.082619" level="INFO">Element 'xpath=//div[@class='error-message-container error']' contains text 'Epic sadface: Username and password do not match any user in this service'.</msg>
+<arg>${ERROR_MESSAGE}</arg>
+<arg>${ERROR_MESSAGE_CONTENT}</arg>
+<arg>Error message is shown</arg>
+<doc>Verifies that element ``locator`` contains text ``expected``.</doc>
+<status status="PASS" start="2025-08-23T18:35:50.046654" elapsed="0.036203"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-08-23T18:35:50.255522" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-15.png"&gt;&lt;img src="selenium-screenshot-15.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-08-23T18:35:50.083399" elapsed="0.172293"/>
+</kw>
+<doc>Verifies error message is shown for login with invalid credentials</doc>
+<status status="PASS" start="2025-08-23T18:35:50.022537" elapsed="0.233322"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-08-23T18:35:50.256399" elapsed="2.319450"/>
+</kw>
+<doc>Test case to verify login is failed for invalid credentials</doc>
+<status status="PASS" start="2025-08-23T18:35:42.823781" elapsed="9.752942"/>
+</test>
+<status status="PASS" start="2025-08-23T18:35:35.069864" elapsed="17.509869"/>
+</suite>
+<status status="PASS" start="2025-08-23T18:35:10.061457" elapsed="42.522800"/>
+</suite>
+<statistics>
+<total>
+<stat pass="4" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Test" id="s1" pass="4" fail="0" skip="0">Test</stat>
+<stat name="Test Cart" id="s1-s1" pass="2" fail="0" skip="0">Test.Test Cart</stat>
+<stat name="Test Login" id="s1-s2" pass="2" fail="0" skip="0">Test.Test Login</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2025-08-23T18:35:10.472556" level="ERROR">Error in file 'C:\Users\user\PycharmProjects\Task20RobotFrameworkMiniProject\test\test_cart.robot' on line 5: Resource file 'variables.robot' does not exist.</msg>
+<msg time="2025-08-23T18:35:10.758225" level="WARN">There was an error managing msedgedriver (error sending request for url (https://msedgedriver.azureedge.net/LATEST_RELEASE_139_WINDOWS)); using driver found in the cache</msg>
+<msg time="2025-08-23T18:35:23.000139" level="WARN">There was an error managing msedgedriver (error sending request for url (https://msedgedriver.azureedge.net/LATEST_RELEASE_139_WINDOWS)); using driver found in the cache</msg>
+<msg time="2025-08-23T18:35:35.079229" level="ERROR">Error in file 'C:\Users\user\PycharmProjects\Task20RobotFrameworkMiniProject\test\test_login.robot' on line 6: Resource file 'variables.robot' does not exist.</msg>
+<msg time="2025-08-23T18:35:35.271926" level="WARN">There was an error managing msedgedriver (error sending request for url (https://msedgedriver.azureedge.net/LATEST_RELEASE_139_WINDOWS)); using driver found in the cache</msg>
+<msg time="2025-08-23T18:35:42.996421" level="WARN">There was an error managing msedgedriver (error sending request for url (https://msedgedriver.azureedge.net/LATEST_RELEASE_139_WINDOWS)); using driver found in the cache</msg>
+</errors>
+</robot>
